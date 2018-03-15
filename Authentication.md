@@ -1,13 +1,13 @@
 ## Set up Jenkins authentication
 
-For Jenkins to communicate with the z/OSMF server over https the z/OSMF server certificate needs to be imported into the Jenkins keychain.
+For Jenkins to communicate with the z/OSMF server over https, the z/OSMF server certificate needs to be imported into the Jenkins keychain.
 
 ### Export the z/OSMF server certificate
   * Export the certificate by navigating to the Z/OSMF server GUI in a web browser and clicking the lock icon to the left of the location bar.
-  *  Additionally your System Programmer can provide you with the certificate
+  *  Additionally, your System Programmer can provide you with the certificate.
 
 ### Import the certificate into Jenkins
-  * Open a terminal (command prompt) with administrative privileges (sudo on Mac) and navigate to the Jenkins jre/bin folder 
+  * Open a terminal (command prompt) with administrative privileges (sudo on Mac) and navigate to the Jenkins jre/bin folder.
 
 ```
 (C:\Program Files (x86)\Jenkins\jre\bin)
@@ -37,9 +37,9 @@ Restart Jenkins by browsing to `http://localhost:8080/restart`
 
 ## Authentication using Liberty
 
-Websphere Liberty has a different approach for managing certs.  It requires the certificate to be imported into the Liberty keytool
+Websphere Liberty has a different approach for managing certs.  It requires the certificate to be imported into the Liberty keytool.
 
-Enable the ssl-1.0 feature in the Liberty server.xml
+Enable the ssl-1.0 feature in the Liberty server.xml file.
 ```
 <featureManager>
     <feature>ssl-1.0</feature>
@@ -55,7 +55,7 @@ ${server.config.dir}/resources/security/key.jks
 ```
 keytool -importcert -file <location of your cert file> -keystore <location of your liberty keystore> -alias yourCertAlias -storepass yourLibertyKeystorePassword
 ```
-* Add this to the server.xml
+* Add this to the server.xml file.
 ```
 <keyStore id="defaultKeyStore" password="yourPassword" /> 
 ```
