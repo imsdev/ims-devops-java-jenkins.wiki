@@ -1,9 +1,9 @@
 ## Set up Jenkins authentication
 
-For Jenkins to communicate with the z/OSMF server over https, the z/OSMF server certificate needs to be imported into the Jenkins keychain.
+For Jenkins to communicate with the z/OSMF server over https, the z/OSMF server certificate needs to be imported into the Jenkins keychain. To do this the z/OSMF server certificate is exported from z/OSMF and then imported into Jenkins.
 
 ### Export the z/OSMF server certificate
-  * Export the certificate by navigating to the Z/OSMF server GUI in a web browser and clicking the lock icon to the left of the location bar.
+  * Export the z/OSMF certificate by navigating to the Z/OSMF server GUI in a web browser and clicking the lock icon to the left of the location bar.  
   *  Additionally, your System Programmer can provide you with the certificate.
 
 ### Import the certificate into Jenkins
